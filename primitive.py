@@ -43,5 +43,3 @@ print("test_falsys:", bool(test_falsys))
 
 test_truthy = "MIT"
 print("test_truthy:", bool(test_truthy))
-def all():
-    pass
